@@ -34,7 +34,7 @@ Open terminal and run<br>
 If you use touch pad of laptop, change setting at System -> Pointing Device -> USB Tablet or USB multi touch.<br>
 7. If you see Windows booted after you "start", congratulations! WinWin Linux can work for you. (Windows will automatically install some drivers and ask you for reboot.) Please wait version 1.0, which let you make installation.<br>
 **[WARNING]** The inside Windows also run as "read-only" mode (Immutable), which means any files or any changes are NOT stored, please be very careful. For exapmle: if you check e-mail with mail software, which delete e-mail from mail server after downloading. But such e-mail are **NOT** stored!! <br>
-8. If Windows doesn't boot like stop booting or repeat reboots with bule screen error, try followings.<br>
+8. If Windows doesn't boot like stop booting or repeat reboots with bule screen error, try followings.
   * Try other settings: System -> Enable I/O APIC -> off, or<br>
   * System -> Processor -> Processor(s) -> 2CPUs if you run Dual-core PC.<br>
 If you find suitable setting for your PC, reporting us will be very helpful.<br>
