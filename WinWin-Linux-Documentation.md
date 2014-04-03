@@ -2,7 +2,7 @@ In a post-Snowden age, WinWin Linux aims to be OS as safe wrapper expecially for
 
 ## Download
 Version 0.2 (testing) for Windows XP (32bit) installed PC.<br>
-[http://http://36.55.236.101/wiwinlinux/iso/winwinlinux-0.2-XP32bit.iso](http://http://36.55.236.101/winwinlinux/iso/winwinlinux-0.2-XP32bit.iso)
+[http://36.55.236.101/wiwinlinux/iso/winwinlinux-0.2-XP32bit.iso](http://36.55.236.101/winwinlinux/iso/winwinlinux-0.2-XP32bit.iso)
 
 ## How-to
 
