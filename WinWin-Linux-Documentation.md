@@ -1,5 +1,5 @@
 In a post-Sir. Snowden age, WinWin Linux aims to be an OS as safe wrapper especially for Windows already installed in your PC.<br>
-Easy boot WinWin Linux let your existing Windows run inside of it. Just boot by USB memory or CD-R without side effects for existing Windows to test if WinWin Linux can work on your PC before installation of WinWin Linux.
+Easy boot WinWin Linux let your existing Windows run inside of it. Just boot by USB memory or CD-R without side effects for existing Windows to test if WinWin Linux can work on your PC before the installation.
 
 ## Download
 Version 0.2 (testing) for Windows XP (32bit) installed PC.
@@ -20,7 +20,7 @@ Three major steps:<br>
 Just boot by USB memory or CD-R to test if it works for you. No installation is needed.
 Don't worry, no side effects for existing Windows is expected because the process is set to read-only mode.<br>
 1. Download ISO image. If you can use bitTorrent, it is great help for us.<br>
-2. Burn ISO image to USB memory or CD/DVD. If your PC can boot from USB memory, it may work faster than CD/DVD booting.<br>
+2. Burn ISO image to USB memory or CD/DVD. You may need to change BIOS setting to choose boot device. If you have no idea about this point, ask IT-guy around you! If your PC can boot from USB memory, it may work faster than CD/DVD booting.<br>
 3. After you booted successfully, choose boot menu like "WinWinLinux 0.2 testing (686-PAE)"<br>
 [Note] WinWin Linux must work **very slow** at this step. It will be improved by step 2 and 3.<br>
 4. After launching graphical desktop, double click desktop icon "winwin-vbox".<br>
@@ -37,7 +37,8 @@ If you use touch pad of laptop, change setting at System -> Pointing Device -> U
 * Try other settings: System -> Enable I/O APIC -> off, or<br>
 * System -> Processor -> Processor(s) -> 2CPUs if you run Dual-core PC.<br>
 If you find suitable setting for your PC, reporting us will be very helpful.<br>
-* Or we have other choice, "Qemu".<br>
+* Or we have other choice, "Qemu".
+
 9. Try "Qemu"<br>
 Double click "winwin-qemu" on desktop, then, new icon will be created at desktop, which is to launch another emulator, "Qemu".
 
