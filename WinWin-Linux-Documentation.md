@@ -39,6 +39,7 @@ If you use touch pad of laptop, change setting at System -> Pointing Device -> U
 If you find suitable setting for your PC, reporting us will be very helpful.<br>
 * Or we have other choice, "Qemu".
 
+***
 9. Try "Qemu"<br>
 Double click "winwin-qemu" on desktop, then, new icon will be created at desktop, which is to launch another emulator, "Qemu".
 
