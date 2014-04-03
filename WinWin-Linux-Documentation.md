@@ -1,9 +1,9 @@
          1         2         3         4         5         6         7         8<br>
-In a post-Sir. Snowden age, WinWin Linux aims to be an OS as safe wrapper especi<br>
-ally for Windows already installed in your PC.<br>
+In a post-Sir. Snowden age, WinWin Linux aims to be an OS as safe wrapper<br>
+especially for Windows already installed in your PC.<br>
 Easy boot WinWin Linux let your existing Windows run inside of it. Just boot by <br>
-USB memory or CD-R without side effects for existing Windows to test if WinWin L<br>
-inux can work on your PC before the installation.
+USB memory or CD-R without side effects for existing Windows to test if WinWin <br>
+Linux can work on your PC before the installation.
 
 ## Download
 Version 0.2 (testing) for Windows XP (32bit) installed PC.
@@ -15,7 +15,8 @@ md5sum: 4b258ad9e6103481e192f55579b0feac
 * Source code: [https://github.com/taro-k/winwin-linux/](https://github.com/taro-k/winwin-linux/)
 
 ## How to use
-Three major steps:<br>
+Three major steps:
+
 1. Test: Just boot by USB memory or CD/DVD to test if it works for you. (Version 0.2 provide only this step.)
 2. Install: Version 1.0 will provide installation function.
 3. Improve: Many tips to get much better performance.
