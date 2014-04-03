@@ -1,9 +1,9 @@
          1         2         3         4         5         6         7         8<br>
 In a post-Sir. Snowden age, WinWin Linux aims to be an OS as safe wrapper<br>
 especially for Windows already installed in your PC.<br>
-Easy boot WinWin Linux let your existing Windows run inside of it. Just boot by <br>
-USB memory or CD-R without side effects for existing Windows to test if WinWin <br>
-Linux can work on your PC before the installation.
+Easy boot WinWin Linux let your existing Windows run inside of it. Just boot<br>
+by USB memory or CD-R without side effects for existing Windows to test<br>
+if WinWin Linux can work on your PC before the installation.
 
 ## Download
 Version 0.2 (testing) for Windows XP (32bit) installed PC.
@@ -34,8 +34,8 @@ ask IT-guy around you!<br>
 [TIPS] USB memory may work faster if your PC can boot from.
 3. After you booted successfully, choose boot menu like<br>
 "WinWinLinux 0.2 testing (686-PAE)"<br>
-[Note] WinWin Linux must work **very slow** at this step.<br>
-It will be improved by step 2 and 3.
+[Note] WinWin Linux must work **very slow** at this step, but it will be<br>
+improved by step 2 and 3.
 4. After booting, double click desktop icon "winwin-vbox".<br>
 **[WARNING]** WinWin Linux is running as read-only mode, which means any<br>
 files or any changes are **NOT** stored for next boot.<br>
@@ -46,42 +46,27 @@ prepare to boot it. When it finishes, a software Virtualbox automatically<br>
 started and you see an entry like "sda" or "hda" on side memu.
 6. Before you "start" to boot Windows, some modifications will help you.<br>
 Click "Setting" botton.
-* If you use touch pad of laptop, change setting at System -> Pointing Device -> USB Tablet or USB multi touch.
-7. If you see Windows booted after you "start", congratulations! WinWin Linux can work for you. (Windows will automatically install some drivers and ask you for reboot.) Please wait version 1.0, which let you make installation.<br>
-**[WARNING]** The inside Windows also run as "read-only" mode (Immutable), which means any files or any changes are NOT stored, please be very careful. For exapmle: if you check e-mail with mail software, which delete e-mail from mail server after downloading. But such e-mail are **NOT** stored!!
+    * If you use touch pad of laptop, change setting at<br>
+    System -> Pointing Device -> USB Tablet or USB multi touch.
+7. If you see Windows booted after you "start", congratulations!<br>
+WinWin Linux can work for you. (Windows will automatically install some<br>
+drivers and ask you for reboot.) Please wait version 1.0, which let you<br>
+make installation.<br>
+**[WARNING]** The inside Windows also run as "read-only" mode (Immutable),<br>
+which means any files or any changes are NOT stored, please be very careful.<br>
+For exapmle: if you check e-mail with mail software, which delete e-mail<br>
+from mail server after downloading. But such e-mail are **NOT** stored!!
 8. If Windows doesn't boot like stop booting or repeat reboots with bule screen error, try followings.
     * Try other settings: System -> Enable I/O APIC -> off, or
     * System -> Processor -> Processor(s) -> 2CPUs if you run Dual-core PC.
-      If you find suitable setting for your PC, reporting us will be very helpful.
+      If you find suitable setting for you, reporting us will be very helpful.
     * Or we have other choice, "Qemu".
 9. Try "Qemu"<br>
-Double click "winwin-qemu" on desktop, then, new icon will be created at desktop, which is to launch another emulator, "Qemu".
+Double click "winwin-qemu" on desktop, then, new icon will be created at<br>
+desktop, which is to launch another emulator, "Qemu".
 
 (I am writing just now!! Stay tuned.)
 If you have any problem, please report to us.<br>
-
-1. shelf.mxp ... マトリックスなんとかのプロジェクトファイル。バイナリ。
-2. shelf.webgl/ ... 上のプロジェクトから作成したHTML5用のランタイムファイルを生成するディレクトリ。
-    * assets/ ... bootstrap用のディレクトリ。
-    * images/ ... 画像を置くディレクトリ。
-    * js/ ... JavaScript用のディレクトリ。
-        * matrixengine-controller-skeleton.js  ... MVCでいうCの部分だが、自動生成されたファイルなので使わない。
-        * controller.js ... 上を書き換えて使えるようにしたファイル。どこを書き換えたかは後述。
-        * model.js ... MVCのMの部分。ほとんどの変更はこのファイル。Modelクラスを定義している。
-        * その他の.js ... プロジェクトが自動生成したファイルなので、ランタイムを作るたびに上書きされるので弄らない。
-    * index.html　... メインのHTMLファイル。
-    * sample.html ... プロジェクトが自動生成したゴミ。基本的には使わない。
-    * manual.html ... 取り扱い説明書。
-    * deploy ... デプロイ用のシェルスクリプト。
-3. misc/ ... テスクチャに使えそうな画像を適当に置くディレクトリ。
-4. bag_images/ ... バックの商品画像置き場。
-5. bag\_info/ ... バックの情報用のCSVなどを置くディレクトリ。
-    * bags.csv ...バックの情報用のCSV
-    * csv_to_array.rb ... CSVを入力として JavaScript の Array 風に変換して出力するスクリプト。
-    * array.js ... 上のファイルの成果物。
-
-* hls_spot/ ... 画像の色相を計算するためのXcodeのプロジェクト。openCVを利用。
-* preview.rb ... WEBrick を利用して localhost:3000 でプレビューするためのスクリプト。
 
 ### Step 2. Install
 
