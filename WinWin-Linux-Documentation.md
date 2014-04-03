@@ -1,15 +1,13 @@
 In a post-Snowden age, WinWin Linux aims to be OS as safe wrapper expecially for Windows already installed in your PC. Easy boot WinWin Linux let your existing Windows run inside of it. Just boot from USB memory or CD-R without installation or sideeffect for existing Windows to test if WinWin Linux can work on your PC.
 
 ## Download
-Version 0.2 (testing) for Windows XP (32bit) installed PC.
-
+Version 0.2 (testing) for Windows XP (32bit) installed PC.<br>
 [http://http://36.55.236.101/wiwinlinux/iso/winwinlinux-20140403-32bit.iso](http://http://36.55.236.101/winwinlinux/iso/winwinlinux-20140403-32bit.iso)
 
 ## How-to
 
-Release plan (to be revised.)
-
-April 3, 2014: Version 0.2 (testing) is released.
+## Release plan (to be revised.)
+### April 3, 2014: Version 0.2 (testing) is released.
 * Only for Windows XP (32bit)
 This is testing version to show basic concept of WinWin Linux.
 It focuses only Windows XP at this moment.
