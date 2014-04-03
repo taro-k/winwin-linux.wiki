@@ -1,4 +1,5 @@
-In a post-Sr. Snowden age, WinWin Linux aims to be OS as safe wrapper especially for Windows already installed in your PC. Easy boot WinWin Linux let your existing Windows run inside of it. Just boot by USB memory or CD-R without installation or sideeffect for existing Windows to test if WinWin Linux can work on your PC.
+In a post-Sir. Snowden age, WinWin Linux aims to be an OS as safe wrapper especially for Windows already installed in your PC.<br>
+Easy boot WinWin Linux let your existing Windows run inside of it. Just boot by USB memory or CD-R without side effects for existing Windows to test if WinWin Linux can work on your PC before installation of WinWin Linux.
 
 ## Download
 Version 0.2 (testing) for Windows XP (32bit) installed PC.
@@ -9,7 +10,7 @@ md5sum: 4b258ad9e6103481e192f55579b0feac
 
 * Source code: [https://github.com/taro-k/winwin-linux/](https://github.com/taro-k/winwin-linux/)
 
-## How-to
+## How to use
 Three major steps:<br>
 1. Test: Just boot by USB memory or CD/DVD to test if it works for you. (Version 0.2 provide only this step.)<br> 
 2. Install: Version 1.0 will provide installation function.<br>
@@ -29,7 +30,7 @@ Open terminal and run<br>
 `$ sudo apt-get update && sudo apt-get install winwin-tools`<br>
 5. "winwin-vbox" tries to detect existing Windows system in your PC and prepare to boot it. When it finishes, a software Virtualbox automatically started and you see an entry like "sda" or "hda" on side memu.<br>
 6. Before you "start" to boot Windows, some modifications will help you. Click "Setting" botton. <br>
-- If you use touch pad of laptop, change setting at System -> Pointing Device -> USB Tablet or USB multi touch.<br>
+If you use touch pad of laptop, change setting at System -> Pointing Device -> USB Tablet or USB multi touch.<br>
 7. If you see Windows booted after you "start", congratulations! WinWin Linux can work for you. (Windows will automatically install some drivers and ask you for reboot.) Please wait version 1.0, which let you make installation.<br>
 **[WARNING]** The inside Windows also run as "read-only" mode (Immutable), which means any files or any changes are NOT stored, please be very careful. For exapmle: if you check e-mail with mail software, which delete e-mail from mail server after downloading. But such e-mail are **NOT** stored!! <br>
 8. If Windows doesn't boot like stop booting or repeat reboots with bule screen error, try followings.<br>
@@ -37,7 +38,8 @@ Open terminal and run<br>
 * System -> Processor -> Processor(s) -> 2CPUs if you run Dual-core PC.<br>
 If you find suitable setting for your PC, reporting us will be very helpful.<br>
 * Or we have other choice, "Qemu".<br>
-9. Try "Qemu"
+9. Try "Qemu"<br>
+Double click "winwin-qemu" on desktop, then, new icon will be created at desktop, which is to launch another emulator, "Qemu".
 
 (I am writing just now!! Stay tuned.)
 If you have any problem, please report to us.<br>
