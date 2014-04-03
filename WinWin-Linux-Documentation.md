@@ -6,7 +6,7 @@ by USB memory or CD-R without side effects for existing Windows to test<br>
 if WinWin Linux can work on your PC before the installation.
 
 ## Download
-Version 0.2 (testing) for Windows XP (32bit) installed PC.
+Version 0.2 (testing) for Windows XP (32bit) PC.
 
 *   ISO image (529MB):<br>
     [http://36.55.236.101/wiwinlinux/iso/winwinlinux-0.2-XP32bit.iso](http://36.55.236.101/winwinlinux/iso/winwinlinux-0.2-XP32bit.iso)<br>
@@ -75,15 +75,17 @@ If you have any problem, please report to us.
 
 ## Release plan (to be revised)
 ### April 3, 2014: Version 0.2 (testing) is released.<br>
-**Only for Windows XP (32bit).** This is testing version to show basic concept of WinWin Linux.
-It focuses only Windows XP (32bit) at this moment.
-You can check if WinWin Linux can work on your PC.
-At this version, no firewall for inside Windows nor Installation function are provided.
-Developers and users are very welcomed to contribute! See blow to find out how you can contribute.
+**Only for Windows XP (32bit).** This is testing version to show basic<br>
+concept of WinWin Linux. It focuses only Windows XP (32bit) at this moment.<br>
+You can check if WinWin Linux can work on your PC. At this version,<br>
+no firewall for inside Windows nor Installation function are provided.<br>
+Developers and users are very welcomed to contribute!<br>
+(See blow to find out how you can contribute.)
 
-### April 8, 2014: Version 1.0 will be released.<br>
+### April 8, 2014: Version 1.0 will be released.
 **Only for Windows XP (32bit)**. New important functions will be
-* Firewall function for inside Windows.<br>
+
+* Firewall function for inside Windows.
 * Installation function.<br>
 * Automatic security update.
 
@@ -109,11 +111,13 @@ For Windows 7, Vista and XP (32bit and 64bit)
 * Host ISO image by bitTorrent.
 
 ## Donation?
-At this moment, we use a poor server to distribute ISO image. Your donation is very welcome, which we will use for better server.
+At this moment, we use a poor server to distribute ISO image.<br>
+Your donation is very welcome, which we will use for better server.
+
 * Bitcoin
 
 ## Acknowledgement
-WinWin Linux is greatly owed to Debian, Debian Live project,
+WinWin Linux is greatly owed to Debian, Debian Live project,<br>
 and, of couse, many GNU/free softwares.
 
 
