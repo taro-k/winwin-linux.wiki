@@ -2,7 +2,7 @@ In a post-Snowden age, WinWin Linux aims to be OS as safe wrapper especially for
 
 ## Download
 Version 0.2 (testing) for Windows XP (32bit) installed PC.
-* ISO image: [http://36.55.236.101/wiwinlinux/iso/winwinlinux-0.2-XP32bit.iso](http://36.55.236.101/winwinlinux/iso/winwinlinux-0.2-XP32bit.iso)<br>
+* ISO image: [http://36.55.236.101/wiwinlinux/iso/winwinlinux-0.2-XP32bit.iso](http://36.55.236.101/winwinlinux/iso/winwinlinux-0.2-XP32bit.iso) (529MB)<br>
 md5sum: 4b258ad9e6103481e192f55579b0feac
 
 * ISO image at bitTorrent:
@@ -11,13 +11,27 @@ md5sum: 4b258ad9e6103481e192f55579b0feac
 
 ## How-to
 Three major steps:<br>
-1. Test: Just boot by USB memory or CD-R to test if it works for you. (Version 0.2 provide only this step.)<br> 
+1. Test: Just boot by USB memory or CD/DVD to test if it works for you. (Version 0.2 provide only this step.)<br> 
 2. Install: Version 1.0 will provide installation function.<br>
 3. Improve: Many tips to get much better performance.
 
 ### Step 1. Test
 Just boot by USB memory or CD-R to test if it works for you. No installation is needed.
-Don't worry, no sideeffect for existing Windows because the process is set to read-only mode.
+Don't worry, no side effects for existing Windows is expected because the process is set to read-only mode.<br>
+1. Download ISO image. If you can use bitTorrent, it is great help for us.<br>
+2. Burn ISO image to USB memory or CD/DVD. If your PC can boot from USB memory, it may work faster than CD/DVD booting.<br>
+3. After you booted successfully, choose boot menu like "WinWinLinux 0.2 testing (686-PAE)"<br>
+[Note] WinWin Linux must work **very slow** at this step. It will be improved by step 2 and 3.<br>
+4. After launching graphical user interface, double click desktop icon "winwin-vbox".
+[Tips] If you are familiar with Linux, the following may make you better before above.<br>
+Open terminal and run<br>
+`$ sudo apt-get update && sudo apt-get install winwin-tools`
+5. "winwin-vbox" tries to detect existing Windows system in your PC and prepare to boot it. When it finishes, a software Virtualbox automatically started and you see an entry like "sda" or "hda" on side memu.<br>
+6. Before you "start" to boot Windows, some modifications will help you. Click "Setting" botton. 
+[WARNING] 
+
+(I am writing just now!! Stay tuned.)
+If you have any problem, please report to us.<br>
 
 ### Step 2. Install
 
@@ -47,12 +61,13 @@ For Windows 7, Vista and XP (32bit and 64bit)
 
 ## How you can contribute
 ### Dear users
-* Report your results.
+* Report your results or bugs.
 * Documentation!
 * Host ISO image by bitTorrent.
 
 ### Dear developers/programmers
-* Join coding!
+* Report your results or bugs.
+* Join coding! We must have a lot of things to conquer.
 * Documentation!
 * Host ISO image by bitTorrent.
 
