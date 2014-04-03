@@ -2,27 +2,26 @@ In a post-Snowden age, WinWin Linux aims to be OS as safe wrapper expecially for
 
 ## Download
 Version 0.2 (testing) for Windows XP (32bit) installed PC.<br>
-[http://http://36.55.236.101/wiwinlinux/iso/winwinlinux-20140403-32bit.iso](http://http://36.55.236.101/winwinlinux/iso/winwinlinux-20140403-32bit.iso)
+[http://http://36.55.236.101/wiwinlinux/iso/winwinlinux-0.2-XP32bit.iso](http://http://36.55.236.101/winwinlinux/iso/winwinlinux-0.2-XP32bit.iso)
 
 ## How-to
 
 ## Release plan (to be revised.)
-### April 3, 2014: Version 0.2 (testing) is released.
-* Only for Windows XP (32bit)
+### April 3, 2014: Version 0.2 (testing) is released.<br>
+Only for Windows XP (32bit)<br>
 This is testing version to show basic concept of WinWin Linux.
-It focuses only Windows XP at this moment.
+It focuses only Windows XP (32bit) at this moment.
 You can check if WinWin Linux can work on your PC.
 No firewall for inside Windows nor Installation function is provided.
 Developers and heavy users are very welcomed to contribute!
 
-### April 8, 2014: Version 1.0 will be released.
-* Only for Windows XP (32bit)
-New important functions
-* Firewall function for inside Windows.
+### April 8, 2014: Version 1.0 will be released.<br>
+Only for Windows XP (32bit)<br>
+New important functions<br>
+* Firewall function for inside Windows.<br>
 * Installation function.
 
-### Some day, 2014: Some Version 1.x wil be released.
-
+### Some day, 2014: Some Version 1.x wil be released.<br>
 * For Windows XP (32bit and 64bit)
 
 ### April 8, 2015: Version 2.0
