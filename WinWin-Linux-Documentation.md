@@ -21,13 +21,17 @@ Don't worry, no side effects for existing Windows is expected because the proces
 1. Download ISO image. If you can use bitTorrent, it is great help for us.<br>
 2. Burn ISO image to USB memory or CD/DVD. If your PC can boot from USB memory, it may work faster than CD/DVD booting.<br>
 3. After you booted successfully, choose boot menu like "WinWinLinux 0.2 testing (686-PAE)"<br>
-[Note] WinWin Linux must work **very slow** at this step. It will be improved by step 2 and 3.<br>
-4. After launching graphical user interface, double click desktop icon "winwin-vbox".
+[Note] WinWin Linux must work **> very slow** at this step. It will be improved by step 2 and 3.<br>
+4. After launching graphical desktop, double click desktop icon "winwin-vbox".<br>
+[WARNING] WinWin Linux is running as read-only mode, which means any file or any change are NOT stored for next boot.<br>
 [Tips] If you are familiar with Linux, the following may make you better before above.<br>
 Open terminal and run<br>
-`$ sudo apt-get update && sudo apt-get install winwin-tools`
+`$ sudo apt-get update && sudo apt-get install winwin-tools`<br>
 5. "winwin-vbox" tries to detect existing Windows system in your PC and prepare to boot it. When it finishes, a software Virtualbox automatically started and you see an entry like "sda" or "hda" on side memu.<br>
-6. Before you "start" to boot Windows, some modifications will help you. Click "Setting" botton. 
+6. Before you "start" to boot Windows, some modifications will help you. Click "Setting" botton. <br>
+* If you use touch pad of laptop, change setting at System -> Pointing Device -> USB Tablet or USB multi touch.
+7. If you see Windows booted, after you "start", congratulations! WinWin Linux can work for you. 
+
 [WARNING] 
 
 (I am writing just now!! Stay tuned.)
