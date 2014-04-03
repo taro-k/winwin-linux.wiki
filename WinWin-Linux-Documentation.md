@@ -32,7 +32,7 @@ Open terminal and run<br>
 * If you use touch pad of laptop, change setting at System -> Pointing Device -> USB Tablet or USB multi touch.<br>
 7. If you see Windows booted, after you "start", congratulations! WinWin Linux can work for you. Please wait version 1.0, which let you make installation.<br>
 **[WARNING]** Inside Windows also run as "read-only" mode (Immutable), which means any files or any changes are NOT stored, please be very careful. For exapmle: if you check e-mail with mail software, which delete e-mail from mail server after downloading. But such e-mail are **NOT** stored!! <br>
-8. Hoge
+8. Hoge<br>
 
 (I am writing just now!! Stay tuned.)
 If you have any problem, please report to us.<br>
