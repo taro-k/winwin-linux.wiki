@@ -2,7 +2,7 @@ In a post-Snowden age, WinWin Linux aims to be OS as safe wrapper expecially for
 
 ## Download
 Version 0.2 (testing) for Windows XP (32bit) installed PC.
-* [http://36.55.236.101/wiwinlinux/iso/winwinlinux-0.2-XP32bit.iso](http://36.55.236.101/winwinlinux/iso/winwinlinux-0.2-XP32bit.iso)<br>
+* ISO image: [http://36.55.236.101/wiwinlinux/iso/winwinlinux-0.2-XP32bit.iso](http://36.55.236.101/winwinlinux/iso/winwinlinux-0.2-XP32bit.iso)<br>
 md5sum: 4b258ad9e6103481e192f55579b0feac
 
 * Source code: [https://github.com/taro-k/winwin-linux/](https://github.com/taro-k/winwin-linux/)
@@ -15,7 +15,7 @@ md5sum: 4b258ad9e6103481e192f55579b0feac
 It focuses only Windows XP (32bit) at this moment.
 You can check if WinWin Linux can work on your PC.
 At this version, no firewall for inside Windows nor Installation function are provided.
-Developers and users are very welcomed to contribute! How I can contribute?
+Developers and users are very welcomed to contribute! See blow to find out how you can contribute.
 
 ### April 8, 2014: Version 1.0 will be released.<br>
 **Only for Windows XP (32bit)**. New important functions will be
@@ -30,6 +30,17 @@ For Windows Vista and XP (32bit and 64bit)
 
 ### April 8, 2016: Version 3.0
 For Windows 7, Vista and XP (32bit and 64bit)
+
+## How you can contribute
+### Dear users
+* Report your results.
+* Documentation!
+### Dear developers/programmers
+* Join coding!
+* Documentation!
+
+## Donation?
+* Bitcoin
 
 ## Acknowledgement
 WinWin Linux is greatly owed to Debian, Debian Live project,
