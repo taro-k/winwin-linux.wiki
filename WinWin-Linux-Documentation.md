@@ -29,10 +29,15 @@ Open terminal and run<br>
 `$ sudo apt-get update && sudo apt-get install winwin-tools`<br>
 5. "winwin-vbox" tries to detect existing Windows system in your PC and prepare to boot it. When it finishes, a software Virtualbox automatically started and you see an entry like "sda" or "hda" on side memu.<br>
 6. Before you "start" to boot Windows, some modifications will help you. Click "Setting" botton. <br>
-* If you use touch pad of laptop, change setting at System -> Pointing Device -> USB Tablet or USB multi touch.<br>
+- If you use touch pad of laptop, change setting at System -> Pointing Device -> USB Tablet or USB multi touch.<br>
 7. If you see Windows booted after you "start", congratulations! WinWin Linux can work for you. (Windows will automatically install some drivers and ask you for reboot.) Please wait version 1.0, which let you make installation.<br>
 **[WARNING]** The inside Windows also run as "read-only" mode (Immutable), which means any files or any changes are NOT stored, please be very careful. For exapmle: if you check e-mail with mail software, which delete e-mail from mail server after downloading. But such e-mail are **NOT** stored!! <br>
-8. Hoge<br>
+8. If Windows doesn't boot like stop booting or repeat reboots with bule screen error, try followings.<br>
+* Try other settings: System -> Enable I/O APIC -> off, or<br>
+* System -> Processor -> Processor(s) -> 2CPUs if you run Dual-core PC.<br>
+If you find suitable setting for your PC, reporting us will be very helpful.<br>
+* Or we have other choice, "Qemu".<br>
+9. Try "Qemu"
 
 (I am writing just now!! Stay tuned.)
 If you have any problem, please report to us.<br>
@@ -52,7 +57,8 @@ Developers and users are very welcomed to contribute! See blow to find out how y
 ### April 8, 2014: Version 1.0 will be released.<br>
 **Only for Windows XP (32bit)**. New important functions will be
 * Firewall function for inside Windows.<br>
-* Installation function.
+* Installation function.<br>
+* Automatic security update.
 
 ### Some day, 2014: Some Version 1.x wil be released.
 For Windows XP (32bit and 64bit)
