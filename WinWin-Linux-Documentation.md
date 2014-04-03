@@ -20,7 +20,8 @@ Three major steps:<br>
 Just boot by USB memory or CD-R to test if it works for you. No installation is needed.
 Don't worry, no side effects for existing Windows is expected because the process is set to read-only mode.<br>
 1. Download ISO image. If you can use bitTorrent, it is great help for us.<br>
-2. Burn ISO image to USB memory or CD/DVD. You may need to change BIOS setting to choose boot device. If you have no idea about this point, ask IT-guy around you! If your PC can boot from USB memory, it may work faster than CD/DVD booting.<br>
+2. Burn ISO image to USB memory or CD/DVD. You may need to change BIOS setting to choose boot device. If you have no idea about this point, ask IT-guy around you!<br>
+[TIPS] If your PC can boot from USB memory, it may work faster than CD/DVD booting.<br>
 3. After you booted successfully, choose boot menu like "WinWinLinux 0.2 testing (686-PAE)"<br>
 [Note] WinWin Linux must work **very slow** at this step. It will be improved by step 2 and 3.<br>
 4. After launching graphical desktop, double click desktop icon "winwin-vbox".<br>
@@ -34,12 +35,10 @@ If you use touch pad of laptop, change setting at System -> Pointing Device -> U
 7. If you see Windows booted after you "start", congratulations! WinWin Linux can work for you. (Windows will automatically install some drivers and ask you for reboot.) Please wait version 1.0, which let you make installation.<br>
 **[WARNING]** The inside Windows also run as "read-only" mode (Immutable), which means any files or any changes are NOT stored, please be very careful. For exapmle: if you check e-mail with mail software, which delete e-mail from mail server after downloading. But such e-mail are **NOT** stored!! <br>
 8. If Windows doesn't boot like stop booting or repeat reboots with bule screen error, try followings.<br>
-* Try other settings: System -> Enable I/O APIC -> off, or<br>
-* System -> Processor -> Processor(s) -> 2CPUs if you run Dual-core PC.<br>
+ * Try other settings: System -> Enable I/O APIC -> off, or<br>
+ * System -> Processor -> Processor(s) -> 2CPUs if you run Dual-core PC.<br>
 If you find suitable setting for your PC, reporting us will be very helpful.<br>
-* Or we have other choice, "Qemu".
-
-***
+ * Or we have other choice, "Qemu".
 9. Try "Qemu"<br>
 Double click "winwin-qemu" on desktop, then, new icon will be created at desktop, which is to launch another emulator, "Qemu".
 
