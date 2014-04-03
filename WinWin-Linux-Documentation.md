@@ -57,6 +57,7 @@ For Windows 7, Vista and XP (32bit and 64bit)
 * Host ISO image by bitTorrent.
 
 ## Donation?
+At this moment, we use a poor server to distribute ISO image. Your donation is very welcome, which we will use for better server.
 * Bitcoin
 
 ## Acknowledgement
