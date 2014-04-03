@@ -39,6 +39,7 @@ If you use touch pad of laptop, change setting at System -> Pointing Device -> U
  * System -> Processor -> Processor(s) -> 2CPUs if you run Dual-core PC.<br>
 If you find suitable setting for your PC, reporting us will be very helpful.<br>
  * Or we have other choice, "Qemu".<br>
+
 9. Try "Qemu"<br>
 Double click "winwin-qemu" on desktop, then, new icon will be created at desktop, which is to launch another emulator, "Qemu".
 
