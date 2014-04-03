@@ -4,7 +4,7 @@ Easy boot WinWin Linux let your existing Windows run inside of it. Just boot<br>
 by USB memory or CD-R without side effects for existing Windows to test<br>
 if WinWin Linux can work on your PC before the installation.
 
-![winwin-diagram](http://36.55.236.101/wiwinlinux/winwin-diagram.png)
+![winwin-diagram](http://36.55.236.101/winwinlinux/winwin-diagram.png)
 
 ## Download
 Version 0.2 (testing) for Windows XP (32bit) PC.
