@@ -17,28 +17,31 @@ Version 0.2 (testing) for Windows XP (32bit) installed PC.
 ## How to use
 Three major steps:
 
-1. Test: Just boot by USB memory or CD/DVD to test if it works for you. (Version 0.2 provide only this step.)
+1. Test: Just boot by USB memory or CD/DVD to test if it works for you.<br>
+   (Version 0.2 provide only this step.)
 2. Install: Version 1.0 will provide installation function.
 3. Improve: Many tips to get much better performance.
 
 ### Step 1. Test
-Just boot by USB memory or CD-R to test if it works for you. No installation is needed.
-Don't worry, no side effects for existing Windows is expected because the process is set to read-only mode.<br>
-1. Download ISO image. If you can use bitTorrent, it is great help for us.<br>
-2. Burn ISO image to USB memory or CD/DVD. You may need to change BIOS setting to choose boot device. If you have no idea about this point, ask IT-guy around you!<br>
-[TIPS] If your PC can boot from USB memory, it may work faster than CD/DVD booting.<br>
-3. After you booted successfully, choose boot menu like "WinWinLinux 0.2 testing (686-PAE)"<br>
-[Note] WinWin Linux must work **very slow** at this step. It will be improved by step 2 and 3.<br>
+Just boot by USB memory or CD-R to test if it works for you. No installation<br>
+is needed. Don't worry, no side effects for existing Windows is expected<br>
+because the process is set to read-only mode.
+
+1. Download ISO image. If you can use bitTorrent, it is great help for us.
+2. Burn ISO image to USB memory or CD/DVD. You may need to change BIOS setting to choose boot device. If you have no idea about this point, ask IT-guy around you!
+[TIPS] If your PC can boot from USB memory, it may work faster than CD/DVD booting.
+3. After you booted successfully, choose boot menu like "WinWinLinux 0.2 testing (686-PAE)"
+[Note] WinWin Linux must work **very slow** at this step. It will be improved by step 2 and 3.
 4. After launching graphical desktop, double click desktop icon "winwin-vbox".<br>
-**[WARNING]** WinWin Linux is running as read-only mode, which means any files or any changes are **NOT** stored for next boot.<br>
+**[WARNING]** WinWin Linux is running as read-only mode, which means any files or any changes are **NOT** stored for next boot.
 [Tips] If you are familiar with Linux, the following may make you better before above.<br>
 Open terminal and run<br>
-`$ sudo apt-get update && sudo apt-get install winwin-tools`<br>
-5. "winwin-vbox" tries to detect existing Windows system in your PC and prepare to boot it. When it finishes, a software Virtualbox automatically started and you see an entry like "sda" or "hda" on side memu.<br>
-6. Before you "start" to boot Windows, some modifications will help you. Click "Setting" botton. <br>
-If you use touch pad of laptop, change setting at System -> Pointing Device -> USB Tablet or USB multi touch.<br>
+`$ sudo apt-get update && sudo apt-get install winwin-tools`
+5. "winwin-vbox" tries to detect existing Windows system in your PC and prepare to boot it. When it finishes, a software Virtualbox automatically started and you see an entry like "sda" or "hda" on side memu.
+6. Before you "start" to boot Windows, some modifications will help you. Click "Setting" botton.
+If you use touch pad of laptop, change setting at System -> Pointing Device -> USB Tablet or USB multi touch.
 7. If you see Windows booted after you "start", congratulations! WinWin Linux can work for you. (Windows will automatically install some drivers and ask you for reboot.) Please wait version 1.0, which let you make installation.<br>
-**[WARNING]** The inside Windows also run as "read-only" mode (Immutable), which means any files or any changes are NOT stored, please be very careful. For exapmle: if you check e-mail with mail software, which delete e-mail from mail server after downloading. But such e-mail are **NOT** stored!! <br>
+**[WARNING]** The inside Windows also run as "read-only" mode (Immutable), which means any files or any changes are NOT stored, please be very careful. For exapmle: if you check e-mail with mail software, which delete e-mail from mail server after downloading. But such e-mail are **NOT** stored!!
 8. If Windows doesn't boot like stop booting or repeat reboots with bule screen error, try followings.
     * Try other settings: System -> Enable I/O APIC -> off, or
     * System -> Processor -> Processor(s) -> 2CPUs if you run Dual-core PC.
