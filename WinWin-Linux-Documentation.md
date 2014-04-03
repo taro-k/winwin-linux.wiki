@@ -10,14 +10,18 @@ md5sum: 4b258ad9e6103481e192f55579b0feac
 * Source code: [https://github.com/taro-k/winwin-linux/](https://github.com/taro-k/winwin-linux/)
 
 ## How-to
-Three major steps:
-1. Test: Just boot by USB memory or CD-R to test if it works for you. No installation is needed and no sideeffect for existing Windows. (Version 0.2 provide only this step.) 
-2. Install: Version 1.0 will provide installation function.
+Three major steps:<br>
+1. Test: Just boot by USB memory or CD-R to test if it works for you. No installation is needed and no sideeffect for existing Windows. (Version 0.2 provide only this step.)<br> 
+2. Install: Version 1.0 will provide installation function.<br>
 3. Improve: Many tips to get much better performance.
 
-### 1. Test
+### Step 1. Test
 Just boot by USB memory or CD-R to test if it works for you. No installation is needed.
 Don't worry, no sideeffect for existing Windows because the process is set to read-only mode.
+
+### Step 2. Install
+
+### Step 3. Improve
 
 ## Release plan (to be revised)
 ### April 3, 2014: Version 0.2 (testing) is released.<br>
