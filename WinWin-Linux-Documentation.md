@@ -49,8 +49,8 @@ Click "Setting" botton.
     * If you use touch pad of laptop, change setting at<br>
     System -> Pointing Device -> USB Tablet or USB multi touch.
 7. If you see Windows booted after you "start", congratulations!<br>
-WinWin Linux can work for you.<br>
-(Windows will automatically install some drivers and ask you for reboot.)<br>
+WinWin Linux works for you.<br>
+(Windows must automatically install some drivers and ask you for reboot.)<br>
 Please wait version 1.0, which let you make installation.<br>
 **[WARNING]** The inside Windows also run as "read-only" mode (Immutable),<br>
 which means any files or any changes are NOT stored, please be very careful.<br>
@@ -60,7 +60,7 @@ from mail server after downloading. But such e-mail are **NOT** stored!!
 screen error, try followings.
     * Try other settings: System -> Enable I/O APIC -> off, or
     * System -> Processor -> Processor(s) -> 2CPUs if you run Dual-core PC.<br>
-      If you find suitable setting for you, reporting us will be very helpful.
+      (If you find suitable setting for you, reporting us will be very helpful.)
     * Or we have other choice, "Qemu".
 9. Try "Qemu"<br>
 Double click "winwin-qemu" on desktop, then, new icon will be created at<br>
