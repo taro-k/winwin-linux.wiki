@@ -45,8 +45,8 @@ Double click "winwin-qemu" on desktop, then, new icon will be created at desktop
 (I am writing just now!! Stay tuned.)
 If you have any problem, please report to us.<br>
 
-* shelf.mxp ... マトリックスなんとかのプロジェクトファイル。バイナリ。
-* shelf.webgl/ ... 上のプロジェクトから作成したHTML5用のランタイムファイルを生成するディレクトリ。
+1. shelf.mxp ... マトリックスなんとかのプロジェクトファイル。バイナリ。
+2. shelf.webgl/ ... 上のプロジェクトから作成したHTML5用のランタイムファイルを生成するディレクトリ。
     * assets/ ... bootstrap用のディレクトリ。
     * images/ ... 画像を置くディレクトリ。
     * js/ ... JavaScript用のディレクトリ。
@@ -58,12 +58,13 @@ If you have any problem, please report to us.<br>
     * sample.html ... プロジェクトが自動生成したゴミ。基本的には使わない。
     * manual.html ... 取り扱い説明書。
     * deploy ... デプロイ用のシェルスクリプト。
-* misc/ ... テスクチャに使えそうな画像を適当に置くディレクトリ。
-* bag_images/ ... バックの商品画像置き場。
-* bag\_info/ ... バックの情報用のCSVなどを置くディレクトリ。
+3. misc/ ... テスクチャに使えそうな画像を適当に置くディレクトリ。
+4. bag_images/ ... バックの商品画像置き場。
+5. bag\_info/ ... バックの情報用のCSVなどを置くディレクトリ。
     * bags.csv ...バックの情報用のCSV
     * csv_to_array.rb ... CSVを入力として JavaScript の Array 風に変換して出力するスクリプト。
     * array.js ... 上のファイルの成果物。
+
 * hls_spot/ ... 画像の色相を計算するためのXcodeのプロジェクト。openCVを利用。
 * preview.rb ... WEBrick を利用して localhost:3000 でプレビューするためのスクリプト。
 
