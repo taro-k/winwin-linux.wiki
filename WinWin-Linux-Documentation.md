@@ -5,6 +5,8 @@ Version 0.2 (testing) for Windows XP (32bit) installed PC.
 * ISO image: [http://36.55.236.101/wiwinlinux/iso/winwinlinux-0.2-XP32bit.iso](http://36.55.236.101/winwinlinux/iso/winwinlinux-0.2-XP32bit.iso)<br>
 md5sum: 4b258ad9e6103481e192f55579b0feac
 
+* ISO image at bitTorrent:
+
 * Source code: [https://github.com/taro-k/winwin-linux/](https://github.com/taro-k/winwin-linux/)
 
 ## How-to
@@ -35,10 +37,12 @@ For Windows 7, Vista and XP (32bit and 64bit)
 ### Dear users
 * Report your results.
 * Documentation!
+* Host ISO image by bitTorrent.
 
 ### Dear developers/programmers
 * Join coding!
 * Documentation!
+* Host ISO image by bitTorrent.
 
 ## Donation?
 * Bitcoin
