@@ -1,4 +1,3 @@
-         1         2         3         4         5         6         7         8<br>
 In a post-Sir. Snowden age, WinWin Linux aims to be an OS as safe wrapper<br>
 especially for Windows already installed in your PC.<br>
 Easy boot WinWin Linux let your existing Windows run inside of it. Just boot<br>
@@ -120,4 +119,4 @@ Your donation is very welcome, which we will use for better server.
 WinWin Linux is greatly owed to Debian, Debian Live project,<br>
 and, of couse, many GNU/free softwares.
 
-
+         1         2         3         4         5         6         7         8
