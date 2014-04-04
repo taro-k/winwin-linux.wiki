@@ -1,7 +1,8 @@
-WinWin Linuxは、ポスト・スノーデン氏時代において, 特にインストール済みのWindowsのための<br>
-安全なラッパー（包み紙）OSとなることを目指しています。簡単に起動できるWinWin Linux上で、<br>
-すでにインストールされているWindowsがそのまま動作します。インストール済みのWindowsに<br>
-悪影響を与えることなく、USBメモリかCD-Rから簡単に起動できます。これでWinWin Linuxを<br>
+WinWin Linuxは、ポスト・スノーデン氏時代において, 特にインストール済みの<br>
+Windowsのための安全なラッパー（包み紙）OSとなることを目指しています。簡単に<br>
+起動できるWinWin Linux上で、すでにインストールされているWindowsが<br>
+そのまま動作します。インストール済みのWindowsに悪影響を与えることなく、<br>
+USBメモリかCD-Rから簡単に起動できます。これでWinWin Linuxを<br>
 あなたのPCにインストールする前に、動作するかテストをすることができます。
 
 ![winwin-diagram](http://36.55.236.101/winwinlinux/winwin-diagram2.png)
@@ -24,9 +25,9 @@ WinWin Linuxは、ポスト・スノーデン氏時代において, 特にイン
 3. 改善: パフォーマンス（動作速度など）を改善するためできることがたくさんあります。
 
 ### ステップ 1. テスト
-USBメモリかCDまたはDVDで起動するだけで、動作確認ができます。このテストのためにインストールは不要。<br>
-心配しないで、このテストはインストール済みのWindowsに悪影響は及ぼしません。なぜなら読込専用で<br>
-処理が進められるからです。
+USBメモリかCDまたはDVDで起動するだけで、動作確認ができます。このテストのために<br>
+インストールは不要。心配しないで、このテストはインストール済みのWindowsに悪影響を<br>
+及ぼしません。なぜなら読込専用で処理が進められるからです。
 
 1. ISOイメージをダウンロードしてください。もしあなたがbitTorrentを使えるなら助かります。
 2. ISOイメージをUSBメモリかCDまたはDVDに焼いてください。起動するデバイスを選ぶために<br>
@@ -42,83 +43,85 @@ BIOSの設定を変える必要があるかもしれません。この点につ�
 ファイルや変更は、次の起動のには保存されていません。<br>
 [コツ] もしLinuxに詳しいなら、事前にターミナルを開いて以下を実行して下さい。<br>
 `$ sudo apt-get update && sudo apt-get install winwin-tools`
-5. "winwin-vbox"はPC内のインストール済みWindowsを自動で探して、その起動に必要な<br>
-準備をします。準備ができたらソフトVirtualboxが自動で立ち上がります。サイドメニューに<br>
-例えば"sda"や"hda"のような項目があるでしょう。
-6. ここで"start"を選択してWindowsを起動する前に, いくつかの設定変更が良いかもしれません。<br>
-"Setting"ボタンをクリックして下さい。
+5. "winwin-vbox"はPC内のインストール済みWindowsを自動で探して、<br>
+その起動に必要な準備をします。準備ができたらソフトVirtualboxが自動で立ち上がります。<br>
+サイドメニューに例えば"sda"や"hda"のような項目があるでしょう。
+6. ここで"start"を選択してWindowsを起動する前に, いくつかの設定変更が<br>
+良いかもしれません。"Setting"ボタンをクリックして下さい。
     * もしノートパソコンのタッチパッドを使っているなら、以下のように変更してください。<br>
     System -> Pointing Device -> USB Tablet or USB multi touch.
 7. もし"start"ボタンをクリックした後、Windowsは起動しましたか？おめでとう！<br>
 WinWin Linuxはあなたのパソコンで動作します。<br>
 (Windowsは自動的にいくつかのドライバをインストールして、再起動をしようとするでしょう。)<br>
-バージョン 1.0をお待ち下さい。それであなたはWinWin Linuxをインストールできるようになります。<br>
+バージョン 1.0をお待ち下さい、WinWin Linuxをインストールできるようになります。<br>
 **[警告]** 現時点では、WinWin Linux上のWindowsも、読込専用(Immutable)で<br>
 動作をしています。これは、Windowsへの変更も保存されていないことを意味します。<br>
 とても気をつけて下さい。例えば、E-mailをチェックした場合、メールソフトはメールサーバから<br>
 多くの場合そのメールを削除します。しかしそのメールはどこにも保存されていません！！
-8. もしWindowsが、起動の途中でストップしたり、エラーが示された真っ青な画面を表示しながら<br>
-再起動を繰り返す場合は以下をお試し下さい。
-    * Try other settings: System -> Enable I/O APIC -> off, or
-    * System -> Processor -> Processor(s) -> 2CPUs if you run Dual-core PC.<br>
-      (If you find suitable setting for you, reporting us will be very helpful.)
-    * Or we have other choice, "Qemu".
-9. Try "Qemu"<br>
-Double click "winwin-qemu" on desktop, then, new icon will be created at<br>
-desktop, which is to launch another emulator, "Qemu".
+8. もしWindowsが、起動の途中でストップしたり、エラーが示された真っ青な画面を<br>
+表示しながら再起動を繰り返す場合は以下をお試し下さい。
+    * 他の設定: System -> Enable I/O APIC -> offにする。または
+    * もしあなたのパソコンがデュアルコアCPUなら<br>
+      system -> Processor -> Processor(s) -> 2CPUs<br>
+      (もしあなたのパソコンで、成功する設定を見つけたなら、それを我々に<br>
+      教えていただけるととても助かります。)
+    * または、もう一つの選択肢"Qemu"を用意しています。
+9. "Qemu"を試してください。<br>
+デスクトップの"winwin-qemu"をダブルクリックします。すると別の新しいアイコンが<br>
+デスクトップにできるでしょう。それでQemuを試すことができます。
 
-(I am writing just now!! Stay tuned.)<br>
-If you have any problem, please report to us.
+(ただいま書きかけ中です。Stay tuned.)<br>
+もし何か問題が発生したら我々に知らせてください。
 
-### Step 2. Install
+### ステップ 2. インストール
 
-### Step 3. Improve
+### ステップ 3. 改善
 
-## Release plan (to be revised)
-### April 3, 2014: Version 0.2 (testing) is released.<br>
-**Only for Windows XP (32bit).** This is testing version to show basic<br>
-concept of WinWin Linux. It focuses only Windows XP (32bit) at this moment.<br>
-You can check if WinWin Linux can work on your PC. At this version,<br>
-no firewall for inside Windows nor Installation function are provided.<br>
-Developers and users are very welcomed to contribute!<br>
-(See blow to find out how you can contribute.)
+## リリース計画 (改訂されることがあります)
+### April 3, 2014: バージョン 0.2 (テスト版) リリース。<br>
+**Windows XP (32bit)のみが対象です。** これはWinWin Linuxの基本的な<br>
+考えを示すテスト版です。現時点ではWindows XP (32bit)のみに焦点をあてています。<br>
+WinWin Linuxがあなたのパソコンで使えるかどうか、確認することができます。<br>
+ファイアウォール機能やインストール機能はまだ含んでいません。<br>
+開発者やユーザの方の貢献を非常に歓迎します。<br>
+(どのように貢献するか、については下記を見てください。)
 
-### April 8, 2014: Version 1.0 will be released.
-**Only for Windows XP (32bit)**. New important functions will be
+### April 8, 2014: バージョン 1.0 リリース予定。
+**Windows XP (32bit)のみが対象です。** 以下の新しい機能を含みます。
 
-* Firewall function for inside Windows.
-* Installation function.<br>
-* Automatic security update.
+* ファイアウォール機能 Windows用(WinWin Linux上での動作時)<br>
+* インストール機能<br>
+* 自動セキュリティ更新機能
 
-### Some day, 2014: Some Version 1.x wil be released.
-For Windows XP (32bit and 64bit)
+### どこかの日, 2014: バージョン 1.? がリリースされるでしょう。
+Windows XP (32bitと64bit)が対象。
 
-### April 8, 2015: Version 2.0
-For Windows Vista and XP (32bit and 64bit)
+### April 8, 2015: バージョン 2.0
+Windows VistaとXP (32bitと64bit)
 
-### April 8, 2016: Version 3.0
-For Windows 7, Vista and XP (32bit and 64bit)
+### April 8, 2016: バージョン 3.0
+Windows 7とVistaとXP (32bitと64bit)
 
-## How you can contribute
-### Dear users
-* Report your results or bugs.
-* Documentation!
-* Host ISO image by bitTorrent.
+## どのように貢献するか
+### ユーザの場合
+* テストの結果や不具合を報告して下さい。
+* 文書を書くのを手伝って下さい。
+* ISOイメージをbitTorrentでホストしてください。
 
-### Dear developers/programmers
-* Report your results or bugs.
-* Join coding! We must have a lot of things to conquer.
-* Documentation!
-* Host ISO image by bitTorrent.
+### 開発者・プログラマの場合
+* 開発に参加してください！取り組む仕事がたくさんあるに違いない。
+* テストの結果や不具合を報告して下さい。
+* 文書を書くのを手伝って下さい。
+* ISOイメージをbitTorrentでホストしてください。
 
-## Donation?
-At this moment, we use a poor server to distribute ISO image.<br>
-Your donation is very welcome, which we will use for better server.
+## 寄付してくれる？
+現在、ISOイメージは貧弱なサーバで配布されています。あなたの寄付は非常に<br>
+歓迎です、それはより良いサーバのために使われるでしょう。
 
 * Bitcoin
 
-## Acknowledgement
-WinWin Linux is greatly owed to Debian, Debian Live project,<br>
-and, of couse, many GNU/free softwares.
+## 謝辞
+WinWin LinuxはDebianプロジェクト、Debian liveプロジェクトそして<br>
+もちろん多くのGNUソフトウェア・"フリー"ソフトウェアの上に成り立っています。
 
          1         2         3         4         5         6         7         8
