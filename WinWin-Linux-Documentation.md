@@ -1,8 +1,9 @@
 In a post-Sir. Snowden age, WinWin Linux aims to be an OS as safe wrapper<br>
-especially for Windows already installed in your PC.<br>
+especially for Windows pre-installed in your PC.<br>
 Easy boot WinWin Linux let your existing Windows run inside of it. Just boot<br>
 by USB memory or CD-R without side effects for existing Windows to test<br>
-if WinWin Linux can work on your PC before the installation.
+whether WinWin Linux can work on your PC before the installation.<br>
+WinWinLinux is based on the latest stable release of Debian GNU/Linux.
 
 ![winwin-diagram](http://36.55.236.101/winwinlinux/winwin-diagram2.png)
 
