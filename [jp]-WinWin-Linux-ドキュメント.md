@@ -3,7 +3,8 @@ Windowsのための安全なラッパー（包み紙）OSとなることを目�
 起動できるWinWin Linux上で、すでにインストールされているWindowsが<br>
 そのまま動作します。インストール済みのWindowsに悪影響を与えることなく、<br>
 USBメモリかCD-Rから簡単に起動できます。これでWinWin Linuxを<br>
-あなたのPCにインストールする前に、動作するかテストをすることができます。
+あなたのPCにインストールする前に、動作するかテストをすることができます。<br>
+WinWinLinuxは最新のDebian安定版に基づいています。
 
 ![winwin-diagram](http://36.55.236.101/winwinlinux/winwin-diagram2.png)
 
