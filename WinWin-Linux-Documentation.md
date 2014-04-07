@@ -8,6 +8,7 @@ WinWinLinux is based on the latest stable release of Debian GNU/Linux.
 ![winwin-diagram](http://36.55.236.101/winwinlinux/winwin-diagram2.png)
 
 ## Download
+You can download and use for free.<br>
 Version 0.2 (testing) for Windows XP (32bit) PC.
 
 *   ISO image (529MB):<br>
