@@ -119,6 +119,9 @@ Your donation is very welcome, which we will use for better server.
 
 * Bitcoin
 
+## Warranty
+WinWinLinux comes with ABSOLUTELY NO WARRANTY.
+
 ## Acknowledgement
 WinWin Linux is greatly owed to Debian, Debian Live project,<br>
 and, of couse, many GNU/free softwares.
