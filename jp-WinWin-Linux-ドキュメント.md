@@ -9,6 +9,7 @@ WinWinLinuxは最新のDebian安定版に基づいています。
 ![winwin-diagram](http://36.55.236.101/winwinlinux/winwin-diagram2.png)
 
 ## ダウンロード
+WinWin Linuxのダウンロードやご利用は無料です。
 バージョン 0.2 (テスト版) Windows XP (32bit) パソコン用.
 
 *   ISOイメージ (529MB):<br>
@@ -120,6 +121,9 @@ Windows 7とVistaとXP (32bitと64bit)
 歓迎です、それはより良いサーバのために使われるでしょう。
 
 * Bitcoin
+
+## 保証など
+WinWin Linuxのご利用に際してはいかなる保証もございません。
 
 ## 謝辞
 WinWin LinuxはDebianプロジェクト、Debian liveプロジェクトそして<br>
