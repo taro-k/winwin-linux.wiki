@@ -84,7 +84,7 @@ no firewall for inside Windows nor Installation function are provided.<br>
 Developers and users are very welcomed to contribute!<br>
 (See blow to find out how you can contribute.)
 
-### April 8, 2014: Version 1.0 will be released.
+### April 9, 2014: Version 1.0 will be released.
 **Only for Windows XP (32bit)**. New important functions will be
 
 * Firewall function for inside Windows.
