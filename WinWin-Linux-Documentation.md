@@ -5,14 +5,14 @@ by USB memory or CD-R without side effects for existing Windows to test<br>
 whether WinWin Linux can work on your PC before the installation.<br>
 WinWinLinux is based on the latest stable release of Debian GNU/Linux.
 
-![winwin-diagram](http://36.55.236.101/winwinlinux/winwin-diagram2.png)
+![winwin-diagram](http://winwinlinux.org/download/winwin-diagram2.png)
 
 ## Download
 You can download and use for free.<br>
 Version 0.2 (testing) for Windows XP (32bit) PC.
 
 *   ISO image (529MB):<br>
-    [http://36.55.236.101/wiwinlinux/iso/winwinlinux-0.2-XP32bit.iso](http://36.55.236.101/winwinlinux/iso/winwinlinux-0.2-XP32bit.iso)<br>
+    [http://winwinlinux.org/download/iso/winwinlinux-0.2-XP32bit.iso](http://winwinlinux.org/download/iso/winwinlinux-0.2-XP32bit.iso)<br>
     md5sum: 4b258ad9e6103481e192f55579b0feac
 *   ISO image at bitTorrent:
 *   Source code: [https://github.com/taro-k/winwin-linux/](https://github.com/taro-k/winwin-linux/)
