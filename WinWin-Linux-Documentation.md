@@ -12,7 +12,7 @@ You can download and use for free.<br>
 Version 1.0 for Windows XP (32bit) PC.
 
 *   ISO image (529MB):<br>
-    [http://winwinlinux.org/download/iso/winwinlinux-0.2-XP32bit.iso](http://winwinlinux.org/download/iso/winwinlinux-0.2-XP32bit.iso)<br>
+    [http://winwinlinux.org/download/iso/winwinlinux-1.0-XP32bit.iso](http://winwinlinux.org/download/iso/winwinlinux-1.0-XP32bit.iso)<br>
     md5sum: 
 *   ISO image at bitTorrent:
 *   Source code: [https://github.com/taro-k/winwin-linux/](https://github.com/taro-k/winwin-linux/)
