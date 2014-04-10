@@ -9,20 +9,25 @@ WinWinLinux is based on the latest stable release of Debian GNU/Linux.
 
 ## Download
 You can download and use for free.<br>
-Version 0.2 (testing) for Windows XP (32bit) PC.
+Version 1.0 for Windows XP (32bit) PC.
 
 *   ISO image (529MB):<br>
     [http://winwinlinux.org/download/iso/winwinlinux-0.2-XP32bit.iso](http://winwinlinux.org/download/iso/winwinlinux-0.2-XP32bit.iso)<br>
-    md5sum: 4b258ad9e6103481e192f55579b0feac
+    md5sum: 
 *   ISO image at bitTorrent:
 *   Source code: [https://github.com/taro-k/winwin-linux/](https://github.com/taro-k/winwin-linux/)
+
+### Old version
+Version 0.2 provide only "test" step.
+*   ISO image (529MB):<br>
+    [http://winwinlinux.org/download/iso/winwinlinux-0.2-XP32bit.iso](http://winwinlinux.org/download/iso/winwinlinux-0.2-XP32bit.iso)<br>
+    md5sum: 4b258ad9e6103481e192f55579b0feac
 
 ## How to use
 Three major steps:
 
 1. Test: Just boot by USB memory or CD/DVD to test if it works for you.<br>
-   (Version 0.2 provide only this step.)
-2. Install: Version 1.0 will provide installation function.
+2. Install: Function to install to local hard disk.
 3. Improve: Many tips to get much better performance.
 
 ### Step 1. Test
@@ -36,7 +41,7 @@ setting to choose boot device. If you have no idea about this point,<br>
 ask IT-guy around you!<br>
 [TIPS] USB memory may work faster if your PC can boot from.
 3. After you booted successfully, choose boot menu like<br>
-"WinWinLinux 0.2 testing (686-PAE)"<br>
+"WinWinLinux 1.0 (686-PAE)"<br>
 [Note] WinWin Linux must work **very slow** at this step, but it will be<br>
 improved by step 2 and 3.
 4. After booting, double click desktop icon "winwin-vbox".<br>
@@ -54,7 +59,6 @@ Click "Setting" botton.
 7. If you see Windows booted after you "start", congratulations!<br>
 WinWin Linux works for you.<br>
 (Windows must automatically install some drivers and ask you for reboot.)<br>
-Please wait version 1.0, which let you make installation.<br>
 **[WARNING]** The inside Windows also run as "read-only" mode (Immutable),<br>
 which means any files or any changes are NOT stored, please be very careful.<br>
 For exapmle: if you check e-mail with mail software, which delete e-mail<br>
@@ -69,12 +73,12 @@ screen error, try followings.
 Double click "winwin-qemu" on desktop, then, new icon will be created at<br>
 desktop, which is to launch another emulator, "Qemu".
 
-(I am writing just now!! Stay tuned.)<br>
-If you have any problem, please report to us.
-
 ### Step 2. Install
+(I am writing just now!! Stay tuned.)<br>
 
 ### Step 3. Improve
+
+If you have any problem, please report to us.
 
 ## Release plan (to be revised)
 ### April 3, 2014: Version 0.2 (testing) is released.<br>
@@ -85,15 +89,14 @@ no firewall for inside Windows nor Installation function are provided.<br>
 Developers and users are very welcomed to contribute!<br>
 (See blow to find out how you can contribute.)
 
-### April 9, 2014: Version 1.0 will be released.
-**Only for Windows XP (32bit)**. New important functions will be
-
-* Firewall function for inside Windows.
+### April 9, 2014: Version 1.0 is released.
+**Only for Windows XP (32bit)**. New important functions are
 * Installation function.<br>
 * Automatic security update.
 
-### Some day, 2014: Some Version 1.x wil be released.
-For Windows XP (32bit and 64bit)
+### Some day, 2014: Some Version 1.x wil be released.<br>
+For Windows XP (32bit and 64bit). New important functions will be
+* Firewall function for inside Windows.
 
 ### April 8, 2015: Version 2.0
 For Windows Vista and XP (32bit and 64bit)
