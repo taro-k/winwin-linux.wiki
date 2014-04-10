@@ -12,9 +12,9 @@ WinWinLinuxは最新のDebian安定版に基づいています。
 WinWin Linuxのダウンロードやご利用は無料です。<br>
 バージョン 1.0 Windows XP (32bit) パソコン用.
 
-*   ISOイメージ (529MB):<br>
-    [http://36.55.236.101/wiwinlinux/iso/winwinlinux-1.0-XP32bit.iso](http://36.55.236.101/winwinlinux/iso/winwinlinux-1.0-XP32bit.iso)<br>
-    md5sum: 4b258ad9e6103481e192f55579b0feac
+*   ISOイメージ (625MB):<br>
+    [http://wiwinlinux.org/download/iso/winwinlinux-1.0-XP32bit.iso](http://winwinlinux.org/download/iso/winwinlinux-1.0-XP32bit.iso)<br>
+    md5sum: 82196e5d397d77c0b8940f44e23c17a8
 *   ISOイメージ　bitTorrent:
 *   ソースコード: [https://github.com/taro-k/winwin-linux/](https://github.com/taro-k/winwin-linux/)
 
