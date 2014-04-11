@@ -129,7 +129,7 @@ WinWinLinux comes with ABSOLUTELY NO WARRANTY.
 WinWin Linux is greatly owed to Debian, Debian Live project,<br>
 and, of couse, many GNU/free softwares.<br>
 Also thanks to
-* Mr. Tran Phu Son for test netbook
+* Mr. Tran Phu Son for test netbook and other helps
 * Mr. Trung and Mr. Niwa for test laptop
 * Ms. Kanae for test laptop
 
