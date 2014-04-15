@@ -117,6 +117,9 @@ We will try to fix this problem.
 
 If you have any problem, please report to us.
 
+## Release plan
+Please visit [release plan](https://github.com/taro-k/winwin-linux/wiki/Release-plan) of the future.
+
 ## How you can contribute
 ### Dear users
 * Report your results or bugs.
