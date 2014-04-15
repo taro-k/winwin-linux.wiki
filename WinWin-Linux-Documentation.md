@@ -86,9 +86,25 @@ Boot WinWin Linux from USB/CD-R, then you can see "GParted" in<br>
 menu -> System.<br>
 Launch GParted and shrink Windows area.
 
-Then, reboot and choose "Install" or "Graphical Install"
+***
 
+Then, reboot and choose "Install" or "Graphical Install".<br>
+Installation is basically same as debian, so you can refer
+[Debian GNU/Linux Installation Guide](https://www.debian.org/releases/stable/amd64/index.html.en)
+in detail. The main difference is "package selection".<br>
+You don't need to choose packages because WinWin Linux packages are<br>
+automatically chosen.<br>
+In partitioning, you should choose "manual".<br>
+Please note that the name of system will always be "Debian", not<br>
+"WinWin Linux" in whole installation process, because we don't work on it<br>
+yet although it must be one of the most excited task for developer!
 
+After installation, you have to add your user to group sudo, disk<br>
+and vboxusers. At first time boot, login as "root", then launch terminal<br>
+and execute,
+`# gpasswd -a YOUR_USER_NAME sudo disk vboxusers`
+Of course substitute YOUR_USER_NAME by the name of your user.<br>
+You have to do this when you allow new user to launch Windows.
 
 (I am writing just now!! Stay tuned.)<br>
 
