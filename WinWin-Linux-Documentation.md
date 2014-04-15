@@ -62,6 +62,34 @@ Double click "winwin-qemu" on desktop, then, new icon will be created at<br>
 desktop, which is to launch another emulator, "Qemu".
 
 ### Step 2. Install
+After you confirmed WinWin Linux can work on you PC, let's install<br>
+WinWin Linux to local hard disk.<br>
+
+You need to prepare disk space for WinWin Linux (approx. 10GB).<br>
+If you already have some disk space, skip here, however,<br>
+in most cases, pre-installed Windows fully uses your entire disk.<br>
+
+#### Slim up Windows
+Launch Windows natively and a some tips to make free space are
+* Delete unused applications
+* Delete data that you don't need
+then,
+* Temporarily, turn off hibernation and paging file, and do deflag.
+Proprietary deflag software may help you to make much free space.
+
+#### Backup up Windows
+You may backup whole of Windows area or important data before proceed,<br>
+especially if you are new to Linux.
+
+#### Shrink Windows
+Boot WinWin Linux from USB/CD-R, then you can see "GParted" in<br>
+menu -> System.<br>
+Launch GParted and shrink Windows area.
+
+Then, reboot and choose "Install" or "Graphical Install"
+
+
+
 (I am writing just now!! Stay tuned.)<br>
 
 ### Step 3. Improve
