@@ -74,7 +74,7 @@ Launch Windows natively and a some tips to make free space are
 * Delete unused applications
 * Delete data that you don't need
 then,
-* Temporarily, turn off hibernation and paging file, and do deflag.
+* Temporarily, turn off hibernation and paging file, and do deflag.<br>
 Proprietary deflag software may help you to make much free space.
 
 #### Backup up Windows
@@ -89,7 +89,7 @@ Launch GParted and shrink Windows area.
 ***
 
 Then, reboot and choose "Install" or "Graphical Install".<br>
-Installation is basically same as debian, so you can refer
+Installation is basically same as debian, so you can refer<br>
 [Debian GNU/Linux Installation Guide](https://www.debian.org/releases/stable/amd64/index.html.en)
 in detail. The main difference is "package selection".<br>
 You don't need to choose packages because WinWin Linux packages are<br>
@@ -101,14 +101,19 @@ yet although it must be one of the most excited task for developer!
 
 After installation, you have to add your user to group sudo, disk<br>
 and vboxusers. At first time boot, login as "root", then launch terminal<br>
-and execute,
-`# gpasswd -a YOUR_USER_NAME sudo disk vboxusers`
+and execute,<br>
+`# gpasswd -a YOUR_USER_NAME sudo disk vboxusers`<br>
 Of course substitute YOUR_USER_NAME by the name of your user.<br>
-You have to do this when you allow new user to launch Windows.
+You have to do this every time when you allow new user to launch Windows.
 
-(I am writing just now!! Stay tuned.)<br>
+[known problem]
+If you use Qemu after installation, it will first show grub menu<br>
+in some second. Please choose Windows, not Linux to launch!<br>
+We will try to fix this problem.
 
 ### Step 3. Improve
+
+(I am writing just now!! Stay tuned.)<br>
 
 If you have any problem, please report to us.
 
