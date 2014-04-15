@@ -31,7 +31,8 @@ ask IT-guy around you!<br>
 3. After you booted successfully, choose boot menu like<br>
 "WinWinLinux 1.0 (686-PAE)"<br>
 [Note] WinWin Linux must work **very slow** at this step, but it will be<br>
-improved by step 2 and 3.
+improved by step 2 and 3.<br>
+The username is "user" with password "live".
 4. After booting, double click desktop icon "winwin-vbox".<br>
 **[WARNING]** WinWin Linux is running as read-only mode, which means any<br>
 files or any changes are **NOT** stored for next boot.<br>
@@ -116,6 +117,12 @@ We will try to fix this problem.
 (I am writing just now!! Stay tuned.)<br>
 
 If you have any problem, please report to us.
+
+## FAQ and Tips
+* An error is displayed when I click "start" button in VirtualBox.<br>
+Take a breath and click the button again.
+* I don't see any new icon after execute "winwin-qemu".<br>
+Refresh display (F5).
 
 ## Release plan
 Please visit [release plan](https://github.com/taro-k/winwin-linux/wiki/Release-plan) of the future.
