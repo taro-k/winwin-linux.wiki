@@ -43,34 +43,6 @@ ask IT-guy around you!<br>
 [Note] WinWin Linux must work **very slow** at this step, but it will be<br>
 improved by step 2 and 3.<br>
 The username is "user" with password "live".
-4. After booting, double click desktop icon "winwin-vbox".<br>
-**[WARNING]** WinWin Linux is running as read-only mode, which means any<br>
-files or any changes are **NOT** stored for next boot.<br>
-[Tips] In advance, if you are familiar with Linux, open terminal and run<br>
-`$ sudo apt-get update && sudo apt-get install winwin-tools`
-5. "winwin-vbox" tries to detect existing Windows system in your PC and<br>
-prepare to boot it. When it finishes, a software Virtualbox automatically<br>
-started and you see an entry like "sda" or "hda" on side memu.
-6. Before you "start" to boot Windows, some modifications will help you.<br>
-Click "Setting" botton.
-    * If you use touch pad of laptop, change setting at<br>
-    System -> Pointing Device -> USB Tablet or USB multi touch.
-7. If you see Windows booted after you "start", congratulations!<br>
-WinWin Linux works for you.<br>
-(Windows must automatically install some drivers and ask you for reboot.)<br>
-**[WARNING]** The inside Windows also run as "read-only" mode (Immutable),<br>
-which means any files or any changes are NOT stored, please be very careful.<br>
-For exapmle: if you check e-mail with mail software, which delete e-mail<br>
-from mail server after downloading. But such e-mail are **NOT** stored!!
-8. If Windows doesn't boot like stop booting or repeat reboots with bule<br>
-screen error, try followings.
-    * Try other settings: System -> Enable I/O APIC -> off, or
-    * System -> Processor -> Processor(s) -> 2CPUs if you run Dual-core PC.<br>
-      (If you find suitable setting for you, reporting us will be very helpful.)
-    * Or we have other choice, "Qemu".
-9. Try "Qemu"<br>
-Double click "winwin-qemu" on desktop, then, new icon will be created at<br>
-desktop, which is to launch another emulator, "Qemu".
 
 ### Step 2. Install
 After you confirmed WinWin Linux can work on you PC, let's install<br>
