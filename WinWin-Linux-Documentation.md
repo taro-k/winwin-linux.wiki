@@ -43,6 +43,9 @@ ask IT-guy around you!<br>
 [Note] WinWin Linux must work **very slow** at this step, but it will be<br>
 improved by step 2 and 3.<br>
 The username is "user" with password "live".
+4. After booting, you can launch the existing Windows inside of WinWin Linux.<br>
+See the section "Test launch" of
+[this page](https://github.com/taro-k/winwin-linux/wiki/Launch-existing-Window-inside-of-WinWin-Linux).
 
 ### Step 2. Install
 After you confirmed WinWin Linux can work on you PC, let's install<br>
@@ -89,6 +92,10 @@ and execute,<br>
 `# gpasswd -a YOUR_USER_NAME sudo disk vboxusers`<br>
 Of course substitute YOUR_USER_NAME by the name of your user.<br>
 You have to do this every time when you allow new user to launch Windows.
+
+4. Now, you can launch the existing Windows inside of WinWin Linux.<br>
+See the section "Launch in write-through mode" of
+[this page](https://github.com/taro-k/winwin-linux/wiki/Launch-existing-Window-inside-of-WinWin-Linux).
 
 [known problem]
 If you use Qemu after installation, it will first show grub menu<br>
