@@ -27,9 +27,17 @@ screen error, try followings.
     * Try other settings: System -> Enable I/O APIC -> off, or
     * System -> Processor -> Processor(s) -> 2CPUs if you run Dual-core PC.<br>
       (If you find suitable setting for you, reporting us will be very helpful.)
-    * Or we have other choice, "Qemu".
+    * Or we have other choice, "Qemu" described in next sub-section.
+
 ### Qemu
 Double click "winwin-qemu" on desktop, then, new icon will be created at<br>
 desktop, which is to launch another emulator, "Qemu".
 
+## Launch in "write-through" mode
+After you tested launching existing Windows in read-only mode, you will<br>
+move to "write-through" mode, in which all changes are recorded.
 
+### VirtualBox
+
+
+### Qemu
