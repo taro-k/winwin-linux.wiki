@@ -38,6 +38,16 @@ After you tested launching existing Windows in read-only mode, you will<br>
 move to "write-through" mode, in which all changes are recorded.
 
 ### VirtualBox
-
+Menu: File -> Virtual Media Manager<br>
+in Hard drive tab, find *.vmdk like sda1.vmdk<br>
+show detail, then you find like {aed9a0f4-xxxx-xxxx...}, whose Type is<br>
+"differencing". Choose "Release" in above icon.<br>
+"Remove" this differencing.<br>
+Choose "Delete" in "VirtualBox - Question" to ask delete this storage file.<br>
+"Modify" *.vmdk like sda1.vmdk<br>
+Choose mod: "Immutable" -> "Writethrough", then "OK".<br>
+Choose "Setting" -> "Storage", choose "Controller: IDE" and "Add Hard Disk"<br>
+"Choose existing disk", choose directory "winwin-vm", choose ?da1.vmdk<br>
+like sda1.vmdk, then "Open". Then "OK" and "Start".
 
 ### Qemu
