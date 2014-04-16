@@ -55,8 +55,12 @@ You need to prepare disk space for WinWin Linux (approx. 10GB).<br>
 If you already have some disk space, skip here, however,<br>
 in most cases, pre-installed Windows fully uses your entire disk.<br>
 
+The following discusses how to generate space for the installtion.
+
+***
+
 #### Slim up Windows
-Launch Windows natively and a some tips to make free space are
+Launch Windows natively to make free space. Here are some tips:
 * Delete unused applications
 * Delete data that you don't need
 then,
