@@ -61,10 +61,9 @@ The following discusses how to generate space for the installtion.
 
 #### Slim up Windows
 Launch Windows natively to make free space. Here are some tips:
-* Delete unused applications
-* Delete data that you don't need
-then,
-* Temporarily, turn off hibernation and paging file, and do deflag.<br>
+* Delete unused applications.
+* And delete data that you don't need.
+* Then, temporarily, turn off hibernation and paging file, and do deflag.<br>
 Proprietary deflag software may help you to make much free space.
 
 #### Backup up Windows
@@ -83,21 +82,21 @@ Installation is basically same as debian, so you can refer<br>
 [Debian GNU/Linux Installation Guide](https://www.debian.org/releases/stable/amd64/index.html.en)
 in detail.<br>
 The main difference is "package selection".<br>
-You don't need to choose packages because WinWin Linux packages are<br>
-automatically chosen.<br>
+There is no packages choosing because pre-fixed as of WinWin Linux.<br>
 In partitioning, you should choose "manual".<br>
 Please note that the name of system will always be "Debian", not<br>
 "WinWin Linux" in whole installation process, because we don't work on it<br>
-yet although it must be one of the most excited task for developer!
+yet although it must be one of the most excited task for us!
 
 After installation, you have to add your user to group sudo, disk<br>
 and vboxusers. At first time boot, login as "root", then launch terminal<br>
 and execute,<br>
 `# gpasswd -a YOUR_USER_NAME sudo disk vboxusers`<br>
 Of course substitute YOUR_USER_NAME by the name of your user.<br>
-You have to do this every time when you allow new user to launch Windows.
+After done this, log out, and log in as your user.<br>
+You have to do above every time when you allow new user to launch Windows.
 
-4. Now, you can launch the existing Windows inside of WinWin Linux.<br>
+Now, you can launch the existing Windows inside of WinWin Linux.<br>
 See the section "Launch in write-through mode" of
 [this page](https://github.com/taro-k/winwin-linux/wiki/Launch-existing-Window-inside-of-WinWin-Linux).
 
