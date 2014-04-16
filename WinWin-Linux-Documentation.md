@@ -1,8 +1,18 @@
+WinWin Linux is the first and unique distribution in terms of its primary<br>
+focuse: "run pre-installed Windows just as it is". Built-in scripts<br>
+automatically detect Windows systems on your PC and prepare necessary<br>
+configures without user's specific knowledge and operations.
+
 In a post-Sir. Snowden age, WinWin Linux aims to be an OS as safe wrapper<br>
-especially for Windows pre-installed in your PC.<br>
-Easy boot WinWin Linux let your existing Windows run inside of it. Just boot<br>
-by USB memory or CD-R without side effects for existing Windows to test<br>
-whether WinWin Linux can work on your PC before the installation.<br>
+especially for Windows pre-installed in your PC. The existing Windows<br>
+without internet connection safely runs inside of WinWin Linux as well as<br>
+application with internet connection such as browser. It means <br>
+WinWin Linux makes XP after support termination much safer.
+
+You can just boot from USB memory or CD-R without side effects for existing<br>
+Windows to test whether WinWin Linux can work on your PC before the<br>
+installation. Let's try!
+
 WinWinLinux is based on the latest stable release of Debian GNU/Linux.
 
 ![winwin-diagram](http://winwinlinux.org/download/winwin-diagram2.png)
