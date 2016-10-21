@@ -9,7 +9,7 @@ USBメモリかCD-Rから簡単に起動できます。これでWinWin Linuxを<
 あなたのPCにインストールする前に、動作するかテストをすることができます。<br>
 WinWinLinuxは最新のDebian安定版に基づいています。
 
-![winwin-diagram](http://36.55.236.101/winwinlinux/winwin-diagram2.png)
+![winwin-diagram](https://joindiaspora.com/uploads/images/scaled_full_e84c30627ca034af42a1.png)
 
 ## ダウンロード
 WinWin Linuxのダウンロードやご利用は無料です。<br>
@@ -88,14 +88,14 @@ WinWin Linuxがあなたのパソコンで使えるかどうか、確認する�
 * インストール機能<br>
 * 自動セキュリティ更新機能
 
-### どこかの日, 2014: バージョン 1.? がリリースされるでしょう。
+### どこかの日: バージョン 1.? がリリースされるでしょう。
 * ファイアウォール機能 Windows用(WinWin Linux上での動作時)<br>
 Windows XP (32bitと64bit)が対象。
 
-### April 8, 2015: バージョン 2.0
+### バージョン 2.0
 Windows VistaとXP (32bitと64bit)
 
-### April 8, 2016: バージョン 3.0
+### バージョン 3.0
 Windows 7とVistaとXP (32bitと64bit)
 
 ## どのように貢献するか
