@@ -15,7 +15,7 @@ installation. Let's try!
 
 WinWinLinux is based on the latest stable release of Debian GNU/Linux.
 
-![winwin-diagram](http://winwinlinux.org/download/winwin-diagram2.png)
+![winwin-diagram](https://joindiaspora.com/uploads/images/scaled_full_e84c30627ca034af42a1.png)
 
 ## Download
 You can download and use for free.<br>
